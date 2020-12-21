@@ -1,5 +1,5 @@
 # React
-> **Example of what it could look like:**\
+> **Example of what it could look like:**
 ```json
     {
       "application": "react",
@@ -13,7 +13,7 @@
 ***
 
 # Flutter
-> **Example of what it could look like:**\
+> **Example of what it could look like:**
 ```json
     {
       "application": "flutter",
@@ -26,7 +26,7 @@
 
 ***
 # Django
-> **Example of what it could look like:**\
+> **Example of what it could look like:**
 ```json
     {
       "application": "django",
@@ -43,7 +43,7 @@
 
 ***
 # Django combined with React
-> **Example of what it could look like:**\
+> **Example of what it could look like:**
 ```json
     {
       "application": "django-react",
